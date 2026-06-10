@@ -194,7 +194,8 @@ Releasing the package.
 
 
 ### Citations
-Under review.
+S. Song, X. Chen. npEA: A NumPy-based Python package that implements vectorized evolutionary algorithms. SoftwareX 35(2026): 102775.
+https://www.sciencedirect.com/science/article/pii/S2352711026002670 
 
 
 ### LICENSE
